@@ -1,4 +1,4 @@
-# 🌐CodeAlpha_AI_Language_Translation_Tool
+# 🌐CodeAlpha_Language_Translation_Tool
 
 A modern, responsive web application built with Python and Streamlit that provides real-time text translation across multiple global languages. This project was developed as part of the **Artificial Intelligence Internship** program at **CodeAlpha**.
 
